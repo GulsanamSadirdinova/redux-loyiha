@@ -1,0 +1,143 @@
+/* .students {
+  padding: 20px;
+}
+
+.students table {
+  width: 100%;
+  /* border-collapse: collapse; 
+  border: none;*/
+
+/* 
+.students th, .students td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.students input {
+  width: 90%;
+  padding: 4px;
+  border: none;
+}
+
+.students button {
+  margin: 2px;
+  padding: 4px 8px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+} */
+ */
+
+
+
+
+
+.students {
+  flex: 1;
+  padding: 30px 40px;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.students h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color:black;
+  margin-bottom: 25px;
+}
+
+/* Table container */
+.students table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+/* Table header */
+.students th {
+  text-align: left;
+  padding: 15px 20px;
+  font-size: 14px;
+  color:black;
+  background-color: #fafafa;
+  border-bottom: 1px solid #eee;
+}
+
+/* Table rows */
+.students td {
+  padding: 15px 20px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: middle;
+}
+
+/* Student image */
+.students img {
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs when editing */
+.students input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+}
+
+.students input:focus {
+  border-color: #f6b100;
+  box-shadow: 0 0 0 2px rgba(246, 177, 0, 0.15);
+}
+
+/* Buttons */
+.students button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  margin: 0 3px;
+}
+
+/* Edit icon */
+.students button:first-child {
+  color: #f6b100;
+}
+
+/* Delete icon */
+.students button:last-child {
+  color: #e53935;
+}
+
+/* Header alignment fix */
+.students thead tr th:first-child {
+  width: 80px;
+}
+
+/* Add new student (if used) */
+.add-student-btn {
+  float: right;
+  background-color: #f6b100;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-student-btn:active {
+  transform: scale(0.97);
+}

@@ -1,0 +1,51 @@
+.sidebar {
+  width: 220px;
+  background:rgb(255, 221, 0);
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.admin{
+  color: orange;
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  margin: 10px 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+/* 
+.menu a:hover {
+  text-decoration: underline;
+} */
+
+.logout {
+  margin-top: 30px;
+  width: 100%;
+  background: crimson;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
